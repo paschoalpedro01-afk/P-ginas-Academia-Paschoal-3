@@ -1,0 +1,262 @@
+@import url('https://fonts.googleapis.com/css2?family=Onest:wght@100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body{
+    background: #2f2f2f;
+    color: white;
+}
+
+header{
+    width: 100%;
+    height: 75px;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #262626;
+}
+
+header img{
+    width: 90px;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a{
+    color: white;
+    font-size: 14px;
+}
+
+header nav a img{
+    width: 65px;
+    border-radius: 30px;
+    border: 1px solid #ff6a00;
+}
+
+
+
+.banner{
+    width: 100%;
+    height: 320px;
+    background-image:
+    linear-gradient(to top, rgba(47,47,47,1), rgba(0,0,0,0.4)),
+    url("../img/banner.png");
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.texto-banner{
+    border-radius: 20px;
+}
+
+.texto-banner h1{
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.texto-banner p{
+    color: #ff6a00;
+    font-size: 18px;
+}
+
+
+
+.titulo{
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 30px;
+}
+
+.titulo h2{
+    font-size: 28px;
+    display: inline-block;
+}
+
+.cards{
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 25px;
+}
+
+.card{
+    background-color: #ff6a00;
+    border-radius: 28px;
+    padding: 25px 15px;
+    text-align: center;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+
+.card:hover{
+    transform: translateY(-6px);
+}
+
+.card img{
+    width: 70px;
+    height: 70px;
+    margin-bottom: 15px;
+}
+
+.card p{
+    color: black;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+
+
+.classificacao{
+    width: 90%;
+    max-width: 900px;
+    margin: 50px auto 30px;
+}
+
+.classificacao h2{
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.box-classificacao{
+    background-color: #ff6a00;
+    border-radius: 20px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    transition: 0.3s;
+}
+
+.box-classificacao:hover{
+    transform: translateY(-4px)
+}
+
+.numero{
+    width: 55px;
+    height: 55px;
+    background: #333;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    font-weight: bold;
+    border: 2px solid white;
+}
+
+.texto h3{
+    color: black;
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.texto p{
+    color: #2d2d2d;
+    font-size: 14px;
+}
+
+
+.feedback{
+    width: 90%;
+    max-width: 700px;
+    margin: auto;
+    margin-bottom: 60px;
+}
+
+.box-feedback{
+    background-color: gray;
+    border-radius: 22px;
+    padding: 35px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.box-feedback:hover{
+    transform: translateY(-4px);
+}
+
+.box-feedback h2{
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.status-flex{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.status-flex p{
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.status-flex img{
+    width: 45px;
+}
+
+
+
+footer{
+    display: flex;
+    flex-direction: row;
+    height: 100px;
+    width: 100%;
+    background-color: #383838;
+    font-size: 18;
+    justify-content: space-between;
+}
+footer p{
+    margin-top: 30px;
+    max-width: 25%;
+    color: white;
+    font-family: Onest, sans-serif;
+}
+
+@media(max-width: 768px){
+
+    header{
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+    }
+
+    .cards{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .box-classificacao{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    footer{
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+        padding: 20px;
+    }
+    footer p{
+        max-width: 100%;
+        text-align: center;
+    }
+}
